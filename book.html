@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Book leaves at Pandhi</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<meta name="description" content="Pick a day, a row and your places in it.">
+<meta name="theme-color" content="#8E2B1D">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>(function(h){h.classList.add('js');try{if(sessionStorage.getItem('covered'))h.classList.add('is-covered')}catch(e){}})(document.documentElement)</script>
+</head>
+<body>
+<div id="splash" aria-hidden="true"></div>
+<noscript><style>#splash{display:none}</style><p class="noscript">Please turn on JavaScript to see the menu and book. You can also call us or walk in.</p></noscript>
+<main data-page="book" data-start="dark" id="main">
+
+<section class="ph" data-tone="dark"><h1 data-lines>Pick your place in the row</h1></section>
+<div class="bk"><section class="bk-1" data-tone="light" aria-label="When"><h2 class="h2">When</h2><div class="bk-d" role="group" aria-label="Day"></div><div class="bk-t"></div></section>
+<section class="bk-2" data-tone="dark" aria-label="Where"><h2 class="h2">Where</h2><div class="bk-n"><span>How many of you?</span><span class="num"><button type="button" data-n="-1" aria-label="One fewer"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12"/></svg></button><output></output><button type="button" data-n="1" aria-label="One more"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M10 4v12"/></svg></button></span></div><div class="bk-r" role="group" aria-label="Places in the row"></div><p class="bk-s" aria-live="polite"></p></section>
+<section class="bk-3" data-tone="light" aria-label="Who"><h2 class="h2">Who</h2><label class="fld">Name<input data-f="name" autocomplete="name" enterkeyhint="next"><span class="err" aria-live="polite"></span></label><label class="fld">Phone<input data-f="phone" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="done"><span class="err" aria-live="polite"></span></label><label class="fld fld-w">Anything we should know<textarea data-f="note" rows="2" placeholder="A chair for grandmother, less spice for the small one"></textarea></label></section><div class="bar"><div><b></b><small></small></div><button class="btn" type="button"><span>Review</span></button></div></div>
+<div class="tok" hidden><section class="info" data-tone="light"><div><h2 class="h2">We do not take bookings</h2><p class="lead" style="margin-top:14px">Take a token at the counter and sit in the next row.</p></div></section><section class="rows" data-stop="The next row" data-tone="light" aria-label="Next row"><h2 class="h2 rows-h"></h2><p class="lead rows-n"></p><ul class="rows-l" aria-label="Rows today"></ul></section></div>
+
+
+</main>
+<script src="vendor/gsap.min.js"></script><script src="vendor/ScrollTrigger.min.js"></script><script src="vendor/SplitText.min.js"></script><script src="vendor/CustomEase.min.js"></script><script src="vendor/lenis.min.js"></script>
+<script src="brand.js"></script><script src="content.js"></script>
+<script src="js/engine.js"></script><script src="js/phone.js"></script><script src="js/site.js"></script><script src="js/leaf3d.js"></script><script src="js/pages.js"></script>
+</body>
+</html>

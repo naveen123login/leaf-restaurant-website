@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Feasts by Pandhi</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<meta name="description" content="Leaf meals for weddings, housewarmings and offices, from 25 to 1,000 leaves.">
+<meta name="theme-color" content="#8E2B1D">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>(function(h){h.classList.add('js');try{if(sessionStorage.getItem('covered'))h.classList.add('is-covered')}catch(e){}})(document.documentElement)</script>
+</head>
+<body>
+<div id="splash" aria-hidden="true"></div>
+<noscript><style>#splash{display:none}</style><p class="noscript">Please turn on JavaScript to see the menu and book. You can also call us or walk in.</p></noscript>
+<main data-page="feasts" data-start="dark" id="main">
+
+<section class="fe-st" data-tone="dark" aria-label="Feasts"><canvas aria-hidden="true"></canvas><img class="fe-still" src="media/img/meals.webp" alt="A meal on a banana leaf"><h1 data-lines>How many are you feeding?</h1></section>
+<section class="fe" data-tone="light" aria-label="What it takes"><p class="fe-n" aria-live="off"><span class="fe-c"></span><span>leaves</span></p><div class="fe-r"><label class="sr" for="fe-n">Number of leaves</label><input type="range" id="fe-n" min="0" max="100" step="0.5"></div><ul class="fe-l"></ul><p class="fe-p"></p></section>
+<section class="frm" data-stop="Ask us" data-tone="light" aria-labelledby="fr-h"><h2 class="h2" id="fr-h" data-lines>Tell us about it</h2><div class="chips fe-k" role="group" aria-label="Occasion"></div><label class="fld">Date, if you have one<input id="fe-d" data-f="date" type="date"></label><label class="fld">Name<input data-f="name" autocomplete="name" enterkeyhint="next"><span class="err" aria-live="polite"></span></label><label class="fld">Phone<input data-f="phone" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="done"><span class="err" aria-live="polite"></span></label><label class="fld">Anything we should know<textarea data-f="note" rows="2"></textarea></label><button class="btn" type="button" data-send><span>Review</span></button></section>
+
+<footer class="foot" data-tone="dark" data-stop="The end"><div class="foot-in"><h2 class="h2">Come hungry</h2><ul aria-label="Pages"><li><a href="menu.html">Menu</a></li><li><a href="kitchen.html">Kitchen</a></li><li><a href="feasts.html">Feasts</a></li><li><a href="visit.html">Visit</a></li><li><a href="parcel.html">Parcel</a></li><li><a href="book.html">Book leaves</a></li></ul><ul aria-label="Contact"><li><span data-open></span></li><li><a data-tel></a></li><li><a data-wa="Hello, is there space in the next row?">WhatsApp</a></li><li><a data-mail></a></li></ul></div><div class="foot-k" role="img" aria-label="A kolam, drawn in one line"></div><p class="foot-l"><span data-b="name"></span><span data-b="place.label"></span><span>Touch the kolam for another one</span></p></footer>
+</main>
+<script src="vendor/gsap.min.js"></script><script src="vendor/ScrollTrigger.min.js"></script><script src="vendor/SplitText.min.js"></script><script src="vendor/CustomEase.min.js"></script><script src="vendor/lenis.min.js"></script>
+<script src="brand.js"></script><script src="content.js"></script>
+<script src="js/engine.js"></script><script src="js/phone.js"></script><script src="js/site.js"></script><script src="js/leaf3d.js"></script><script src="js/pages.js"></script>
+</body>
+</html>
